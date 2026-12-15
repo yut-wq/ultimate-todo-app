@@ -1,0 +1,20 @@
+body {
+    background-color: #ffffff;
+    color: #202020;
+}
+
+h1 {
+    background-color: #F9F9F9;
+}
+
+ul {
+    border: 1px solid #D9D9D9;
+}
+
+li {
+    transition: background-color 150ms ease;
+}
+
+li:hover {
+    background-color: #E8E8E8;
+}
